@@ -1,0 +1,16 @@
+bin/
+*.o
+*.mhs
+*.mmi
+*.bt2
+*.fq
+*.fastq
+*.gz
+*.bam
+*.bai
+__pycache__/
+*.pyc
+.DS_Store
+results/
+logs/
+tmp/
